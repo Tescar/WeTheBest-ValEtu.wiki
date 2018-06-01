@@ -187,6 +187,13 @@ o	Done: le code est en production, et le ticket est fermé.
 Certains déplacements sont automatisés, par exemple, dès que l’on fusionne la branche liée à une Issue dans le master depuis GitHub, automatiquement Waffle va déplacer l’Issue dans la colonne «Done».
 Cet outil permet donc de visualiser de manière simplifiée le flux des différentes Issues qui sont traitées par toute l’équipe.
 En plus de toutes les fonctionnalités que nous avons vues plus haut, Waffle est aussi un bon outil de mesure pour voir son avancée selon le nombre de «points» que l’équipe affecte à chaque issue avant le début de chaque Sprint. Ce qui nous permet de nous remettre en question, d’optimiser notre travail, et de se demander pourquoi certains Sprints ont été plus faciles que d’autres à réaliser ou non.
+---------------------------------------------------loveson------------------
+WOW SLIDER
+nous utilisons wow slider c’est un outil qui nous permet de generer des panneaux d’images  coulissantes  et qui est connu sous le noms de slide ou carrousel . justement c’est une methode ou technique utilisée souvent par les webmasters .cet outil nous aide a mieux gerer la convialité  de l’ application ValEtu et qui s’ancharge d’afficher les informations  très rapide aux Etudiants  . 
+wow Slider vous donne la possibilté de faire des slides avec vos propre images .votre style preféré ainsi que des effets . il nous  genèe un enemble de script necessaire . on peut l’utiliser sur   OS: pour Windows 7/8/10 (32 et 64 bits) et Mac OS . il est multlilangage et a 
+Prix Gratuit pour un usage non commercial
+
+-------------------------------------------------------------------------------------
 
 ### Procédure pour obtenir une copie du code
 Pour obtenir une copie des codes, il suffit d’aller sur le compte du projet dans GitHub
@@ -245,11 +252,27 @@ Pour télécharger le projet, on peut ouvrir le projet sur GitHubDesktop.
 
 ### Procédure pour exécuter le projet
 Le système ValEtu n’a pas un fichier exécutable, par contre pour lancer la page d’Index.php sur le serveur WAMP.
-
+-----------------------------------------------------------------------------loveson--------------
 ### Environnements de déploiement
+1-	un serveur d’intégration
 Nous utilisons WAMP server étant qu’environnement de déploiement à partir duquel nos différents fichiers Script  peuvent compiler l’exécutable et nous avons fait les tests unitaires de nos différents script PHP en locale et permettant aussi de faire fonctionner localement  sans avoir à connecter  sur  un serveur externe.
 En utilisant ce serveur lors d’exécution de notre différent script  nous  trouvons les différents bogues  qui se produisent. 
+2-	un serveur de test fonctionnel
+avec l’utilisation de wamp server  pour faire  les tests fonctionnels  et qui nous serve  à  faire justement un test automatique sur toutes les fonttionnalités de notre  l’application ValEtu .ce test a été decrit même dans le cahier des chage du projet .
+         Pourquoi l’equipe wethebest a fait des tests  fonctionnels
+nous avons fait des tests fonctionnels  pour mieux connaitre le fonctionnement de l’application  ValETU. 
+il nous permet de trouver les bogues des differentes fonctionnalités 
+il permet aussi de trouver les cas de tests fonctionnels 
+ll nous permet d’avoir une documentation plus precise sur l’application ValETU 
+il assure serainement l’evolution de notre application valEtu 
 
+comment nous nous mettons en place les differents tests  fonctionnels :
+l’equipe a choisi de faire le test 
+1-	avant  d’implémenter  une nouvelle fonctionnalité
+2-	après avoir implémenté une nouvelle fonctionnalité
+3-	au moment ou   l’équipe a trouvé une anomalie 
+
+-----------------------------------------------------------
 
 
 ### Norme de programmation
