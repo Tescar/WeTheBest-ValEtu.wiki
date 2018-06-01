@@ -191,13 +191,14 @@ En plus de toutes les fonctionnalités que nous avons vues plus haut, Waffle est
 ---------------------------------------------------------------------------------------------------------------------------
 
 WOW SLIDER
+
 nous utilisons wow slider c’est un outil qui nous permet de generer des panneaux d’images  coulissantes  et qui est connu sous le noms de slide ou carrousel . justement c’est une methode ou technique utilisée souvent par les webmasters .cet outil nous aide a mieux gerer la convialité  de l’ application ValEtu et qui s’ancharge d’afficher les informations  très rapide aux Etudiants  . 
+
+
 wow Slider vous donne la possibilté de faire des slides avec vos propre images .votre style preféré ainsi que des effets . il nous  genèe un enemble de script necessaire . on peut l’utiliser sur   OS: pour Windows 7/8/10 (32 et 64 bits) et Mac OS . il est multlilangage et a 
 Prix Gratuit pour un usage non commercial
 
 --------------------------------------------------------------------------------------------------------------------------
-
-
 
 ### Procédure pour obtenir une copie du code
 Pour obtenir une copie des codes, il suffit d’aller sur le compte du projet dans GitHub
@@ -257,7 +258,7 @@ Pour télécharger le projet, on peut ouvrir le projet sur GitHubDesktop.
 ### Procédure pour exécuter le projet
 Le système ValEtu n’a pas un fichier exécutable, par contre pour lancer la page d’Index.php sur le serveur WAMP.
 
------------------------------------------------------------------------------loveson---------------------------------------
+----------------------------------------------------------------loveson---------------------------------------
 ### Environnements de déploiement
 
 1-	un serveur d’intégration
