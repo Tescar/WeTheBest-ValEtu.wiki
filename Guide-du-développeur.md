@@ -259,12 +259,18 @@ Le système ValEtu n’a pas un fichier exécutable, par contre pour lancer la p
 
 -----------------------------------------------------------------------------loveson---------------------------------------
 ### Environnements de déploiement
+
 1-	un serveur d’intégration
+
 Nous utilisons WAMP server étant qu’environnement de déploiement à partir duquel nos différents fichiers Script  peuvent compiler l’exécutable et nous avons fait les tests unitaires de nos différents script PHP en locale et permettant aussi de faire fonctionner localement  sans avoir à connecter  sur  un serveur externe.
 En utilisant ce serveur lors d’exécution de notre différent script  nous  trouvons les différents bogues  qui se produisent. 
+
 2-	un serveur de test fonctionnel
+
 avec l’utilisation de wamp server  pour faire  les tests fonctionnels  et qui nous serve  à  faire justement un test automatique sur toutes les fonttionnalités de notre  l’application ValEtu .ce test a été decrit même dans le cahier des chage du projet .
-         Pourquoi l’equipe wethebest a fait des tests  fonctionnels
+
+  Pourquoi l’equipe wethebest a fait des tests  fonctionnels
+
 nous avons fait des tests fonctionnels  pour mieux connaitre le fonctionnement de l’application  ValETU. 
 il nous permet de trouver les bogues des differentes fonctionnalités 
 il permet aussi de trouver les cas de tests fonctionnels 
@@ -273,12 +279,12 @@ il assure serainement l’evolution de notre application valEtu
 
 comment nous nous mettons en place les differents tests  fonctionnels :
 l’equipe a choisi de faire le test 
+
 1-	avant  d’implémenter  une nouvelle fonctionnalité
 2-	après avoir implémenté une nouvelle fonctionnalité
 3-	au moment ou   l’équipe a trouvé une anomalie 
 
----------------------------------------------------------------------------------------------------------------------------
-
+--------------------------------------------------------------------------------------------------------------------------
 
 ### Norme de programmation
 Lors de la création de l’application Web ValEtu, le respect des normes du W3C assure le bon fonctionnement du système  et offre plusieurs avantages notables à court et long terme. Par exemple, un site Web construit selon les dernières normes établies par le W3C bénéficiera d'une durée de vie prolongée et sera compatible avec les différents navigateurs Web. En suivant les dernières normes du W3C, ValEtu s'assure de développer du bon et du forme selon les principes de W3C.
