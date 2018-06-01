@@ -272,17 +272,23 @@ avec l’utilisation de wamp server  pour faire  les tests fonctionnels  et qui 
 
   Pourquoi l’equipe wethebest a fait des tests  fonctionnels
 
-nous avons fait des tests fonctionnels  pour mieux connaitre le fonctionnement de l’application  ValETU. 
+nous avons fait des tests fonctionnels  pour mieux connaitre le fonctionnement de l’application  ValETU.
+ 
 il nous permet de trouver les bogues des differentes fonctionnalités 
+
 il permet aussi de trouver les cas de tests fonctionnels 
+
 ll nous permet d’avoir une documentation plus precise sur l’application ValETU 
+
 il assure serainement l’evolution de notre application valEtu 
 
 comment nous nous mettons en place les differents tests  fonctionnels :
 l’equipe a choisi de faire le test 
 
 1-	avant  d’implémenter  une nouvelle fonctionnalité
+
 2-	après avoir implémenté une nouvelle fonctionnalité
+
 3-	au moment ou   l’équipe a trouvé une anomalie 
 
 --------------------------------------------------------------------------------------------------------------------------
