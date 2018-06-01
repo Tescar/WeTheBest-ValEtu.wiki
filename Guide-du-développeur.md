@@ -187,13 +187,17 @@ o	Done: le code est en production, et le ticket est fermé.
 Certains déplacements sont automatisés, par exemple, dès que l’on fusionne la branche liée à une Issue dans le master depuis GitHub, automatiquement Waffle va déplacer l’Issue dans la colonne «Done».
 Cet outil permet donc de visualiser de manière simplifiée le flux des différentes Issues qui sont traitées par toute l’équipe.
 En plus de toutes les fonctionnalités que nous avons vues plus haut, Waffle est aussi un bon outil de mesure pour voir son avancée selon le nombre de «points» que l’équipe affecte à chaque issue avant le début de chaque Sprint. Ce qui nous permet de nous remettre en question, d’optimiser notre travail, et de se demander pourquoi certains Sprints ont été plus faciles que d’autres à réaliser ou non.
----------------------------------------------------loveson------------------
+
+---------------------------------------------------------------------------------------------------------------------------
+
 WOW SLIDER
 nous utilisons wow slider c’est un outil qui nous permet de generer des panneaux d’images  coulissantes  et qui est connu sous le noms de slide ou carrousel . justement c’est une methode ou technique utilisée souvent par les webmasters .cet outil nous aide a mieux gerer la convialité  de l’ application ValEtu et qui s’ancharge d’afficher les informations  très rapide aux Etudiants  . 
 wow Slider vous donne la possibilté de faire des slides avec vos propre images .votre style preféré ainsi que des effets . il nous  genèe un enemble de script necessaire . on peut l’utiliser sur   OS: pour Windows 7/8/10 (32 et 64 bits) et Mac OS . il est multlilangage et a 
 Prix Gratuit pour un usage non commercial
 
--------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
+
+
 
 ### Procédure pour obtenir une copie du code
 Pour obtenir une copie des codes, il suffit d’aller sur le compte du projet dans GitHub
@@ -252,7 +256,8 @@ Pour télécharger le projet, on peut ouvrir le projet sur GitHubDesktop.
 
 ### Procédure pour exécuter le projet
 Le système ValEtu n’a pas un fichier exécutable, par contre pour lancer la page d’Index.php sur le serveur WAMP.
------------------------------------------------------------------------------loveson--------------
+
+-----------------------------------------------------------------------------loveson---------------------------------------
 ### Environnements de déploiement
 1-	un serveur d’intégration
 Nous utilisons WAMP server étant qu’environnement de déploiement à partir duquel nos différents fichiers Script  peuvent compiler l’exécutable et nous avons fait les tests unitaires de nos différents script PHP en locale et permettant aussi de faire fonctionner localement  sans avoir à connecter  sur  un serveur externe.
@@ -272,7 +277,7 @@ l’equipe a choisi de faire le test
 2-	après avoir implémenté une nouvelle fonctionnalité
 3-	au moment ou   l’équipe a trouvé une anomalie 
 
------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------
 
 
 ### Norme de programmation
