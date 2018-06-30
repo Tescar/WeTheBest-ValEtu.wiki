@@ -188,7 +188,7 @@ Certains déplacements sont automatisés, par exemple, dès que l’on fusionne 
 Cet outil permet donc de visualiser de manière simplifiée le flux des différentes Issues qui sont traitées par toute l’équipe.
 En plus de toutes les fonctionnalités que nous avons vues plus haut, Waffle est aussi un bon outil de mesure pour voir son avancée selon le nombre de «points» que l’équipe affecte à chaque issue avant le début de chaque Sprint. Ce qui nous permet de nous remettre en question, d’optimiser notre travail, et de se demander pourquoi certains Sprints ont été plus faciles que d’autres à réaliser ou non.
 
----------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -288,3 +288,6 @@ l’equipe a choisi de faire le test
 
 ### Norme de programmation
 Lors de la création de l’application Web ValEtu, le respect des normes du W3C assure le bon fonctionnement du système  et offre plusieurs avantages notables à court et long terme. Par exemple, un site Web construit selon les dernières normes établies par le W3C bénéficiera d'une durée de vie prolongée et sera compatible avec les différents navigateurs Web. En suivant les dernières normes du W3C, ValEtu s'assure de développer du bon et du forme selon les principes de W3C.
+
+
+
