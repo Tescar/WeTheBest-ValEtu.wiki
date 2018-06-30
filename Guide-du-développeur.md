@@ -286,6 +286,22 @@ l’equipe a choisi de faire le test
 
 --------------------------------------------------------------------------------------------------------------------------
 
+### Architecture de l'application ValEtu
+- Modele de donnees
+
+![Modele de donnees](https://github.com/Tescar/WeTheBest-ValEtu/blob/master/wethebest-valEtu/mesImages/Schema%20relationnel%20BD.PNG)
+
+- Modele des cas d'utilisation
+
+![CU de l'administrateur](https://github.com/Tescar/WeTheBest-ValEtu/blob/master/wethebest-valEtu/mesImages/CU-ADMINISTRATEUR.PNG)
+
+![CU d'Etudiant](https://github.com/Tescar/WeTheBest-ValEtu/blob/master/wethebest-valEtu/mesImages/Diagramme%20de%20CU.PNG)
+
+- Diagramme de classe
+
+![Modele de donnees](https://github.com/Tescar/WeTheBest-ValEtu/blob/master/wethebest-valEtu/mesImages/Modele%20de%20donn%C3%A9es.PNG)
+
+
 ### Norme de programmation
 Lors de la création de l’application Web ValEtu, le respect des normes du W3C assure le bon fonctionnement du système  et offre plusieurs avantages notables à court et long terme. Par exemple, un site Web construit selon les dernières normes établies par le W3C bénéficiera d'une durée de vie prolongée et sera compatible avec les différents navigateurs Web. En suivant les dernières normes du W3C, ValEtu s'assure de développer du bon et du forme selon les principes de W3C.
 
